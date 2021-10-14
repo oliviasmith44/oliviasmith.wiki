@@ -16,6 +16,9 @@ Through proper Planning, students can set a planner that will allow them to comp
 If you have a firm timetable, be quick to apply the correct timing in your assignments. Doing so will enable you to stick to the deadlines and avoid the last-minute rush. Besides, plenty of points have been collected by the student, which is toxic in today’s society. Therefore, it is vital to shun away from such hurdles as they will consume most of your time and effort.
 
 **Useful Resources**
+
 [What to Expect In a Custom Thesis Writing Service#](https://rentry.co/qnb2g)
+
 [Descriptive essay writing help#](https://rentry.co/wy6em)
+
 [Get Quality College Papers for Sale From Experts](https://schoolnotes.com/blogs/view/131808)
